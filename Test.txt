@@ -1,2 +1,4 @@
 Hello
 Testing
+
+This is merge test with no conflict
